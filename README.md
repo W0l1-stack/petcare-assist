@@ -4,6 +4,10 @@ PetCare Assist is a mobile-first pet wellness companion for keeping a pet's acti
 
 The project is designed around a simple principle: useful pet-care organization without pretending to be a veterinarian, insurer, or emergency service.
 
+## Languages & Tools
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-3762E3?style=for-the-badge&logo=googlegemini&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-24292F?style=for-the-badge&logo=githubpages&logoColor=white)
+
 ## Live app
 
 **GitHub Pages:** https://w0l1-stack.github.io/petcare-assist/
